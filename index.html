@@ -5,7 +5,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#142817">
-  <meta name="description" content="CHOP HOUSE 27 — 27 Reasons to Love Every Bite. Good food, great taste, right here in Lokoja.">
+  <meta name="description" content="CHOP HOUSE 27 — 27 Reasons to Love Every Bite. Good food and great moments in Lokoja.">
+
   <title>CHOP HOUSE 27 | 27 Reasons to Love Every Bite</title>
 
   <style>
@@ -58,6 +59,8 @@
       background: var(--gold);
     }
 
+    /* HEADER AND LOGO */
+
     header {
       background: var(--green);
       color: var(--ivory);
@@ -65,7 +68,7 @@
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: 20px;
+      gap: 25px;
       position: sticky;
       top: 0;
       z-index: 20;
@@ -75,15 +78,21 @@
     .brand {
       display: flex;
       align-items: center;
-      min-width: 0;
+      justify-content: center;
+      flex-shrink: 0;
+      background: var(--ivory);
+      padding: 8px 12px;
+      border: 1px solid var(--gold);
+      border-radius: 3px;
+      overflow: hidden;
     }
 
     .brand img {
       display: block;
-      width: 190px;
-      max-height: 75px;
+      width: 225px;
+      max-height: 95px;
       object-fit: contain;
-      object-position: left center;
+      object-position: center;
     }
 
     nav {
@@ -112,6 +121,12 @@
       border-radius: 3px;
       font-weight: 800;
     }
+
+    .cart-nav:hover {
+      background: var(--gold-light);
+    }
+
+    /* HERO */
 
     .hero {
       background:
@@ -188,6 +203,8 @@
       transform: translateY(-2px);
     }
 
+    /* INTRO STRIP */
+
     .intro-strip {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -223,6 +240,8 @@
       margin-top: 3px;
     }
 
+    /* GENERAL SECTIONS */
+
     section {
       padding: 75px 7%;
     }
@@ -249,6 +268,8 @@
       margin-top: 12px;
       font-size: 14px;
     }
+
+    /* MENU */
 
     .menu-section {
       background: var(--cream);
@@ -330,6 +351,8 @@
       color: var(--green);
     }
 
+    /* ABOUT */
+
     .about-section {
       background: var(--ivory);
       text-align: center;
@@ -353,6 +376,8 @@
       line-height: 1;
       margin-bottom: 10px;
     }
+
+    /* ORDER AND CART */
 
     .order-section {
       background: #f9f5ed;
@@ -436,6 +461,8 @@
       font-weight: 800;
     }
 
+    /* CHECKOUT FORM */
+
     .form-group {
       margin-bottom: 15px;
     }
@@ -498,6 +525,8 @@
       cursor: not-allowed;
     }
 
+    /* LOCATION AND FOOTER */
+
     .location-section {
       background: var(--green);
       color: var(--ivory);
@@ -529,14 +558,17 @@
       color: var(--gold-light);
     }
 
+    /* TABLET */
+
     @media (max-width: 800px) {
       header {
         padding: 12px 5%;
+        gap: 15px;
       }
 
       .brand img {
-        width: 145px;
-        max-height: 60px;
+        width: 180px;
+        max-height: 80px;
       }
 
       nav {
@@ -553,27 +585,33 @@
       }
     }
 
+    /* MOBILE */
+
     @media (max-width: 520px) {
       header {
         flex-wrap: wrap;
         justify-content: center;
+        padding: 12px 4%;
       }
 
       .brand {
-        width: 100%;
-        justify-content: center;
+        padding: 6px 10px;
       }
 
       .brand img {
-        width: 170px;
-        max-height: 65px;
-        object-position: center;
+        width: 190px;
+        max-height: 80px;
       }
 
       nav {
         width: 100%;
         justify-content: center;
-        gap: 17px;
+        gap: 14px;
+        font-size: 10px;
+      }
+
+      .cart-nav {
+        padding: 9px 11px;
       }
 
       .hero {
@@ -649,11 +687,16 @@
       .cart-item {
         font-size: 12px;
       }
+
+      .cart-controls {
+        gap: 5px;
+      }
     }
   </style>
 </head>
 
 <body>
+
   <div class="top-line"></div>
 
   <header>
@@ -665,39 +708,58 @@
       <a href="#home">Home</a>
       <a href="#menu">Menu</a>
       <a href="#about">Our Story</a>
-      <button class="cart-nav" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">
+
+      <button
+        class="cart-nav"
+        type="button"
+        onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">
         My Order (<span id="cart-count">0</span>)
       </button>
     </nav>
   </header>
 
   <main>
+
+    <!-- HERO SECTION -->
+
     <section class="hero" id="home">
       <div class="hero-content">
         <div class="eyebrow">Welcome to CHOP HOUSE 27</div>
-        <h1>Good food.<br><span>Great moments.</span></h1>
+
+        <h1>
+          Good food.<br>
+          <span>Great moments.</span>
+        </h1>
+
         <p>
           Every bite should be worth remembering. Discover satisfying meals,
           familiar favourites and flavours made to bring people together.
         </p>
+
         <a class="primary-btn" href="#menu">EXPLORE OUR MENU</a>
       </div>
     </section>
+
+    <!-- BRAND PROMISE -->
 
     <div class="intro-strip">
       <div class="intro-item">
         <strong>Made with care</strong>
         <span>Good food, always</span>
       </div>
+
       <div class="intro-item">
         <strong>Easy ordering</strong>
         <span>Order on WhatsApp</span>
       </div>
+
       <div class="intro-item">
         <strong>Lokoja, Kogi</strong>
         <span>Find us locally</span>
       </div>
     </div>
+
+    <!-- MENU SECTION -->
 
     <section class="menu-section" id="menu">
       <div class="section-heading">
@@ -709,13 +771,18 @@
       <div class="menu-grid" id="menu-grid"></div>
     </section>
 
+    <!-- ABOUT SECTION -->
+
     <section class="about-section" id="about">
       <div class="about-copy">
         <div class="about-mark">27</div>
+
         <div class="eyebrow">The CHOP HOUSE 27 experience</div>
+
         <h2 style="font-family:Georgia,serif;color:var(--green);font-size:38px;font-weight:500;">
           27 Reasons to Love Every Bite
         </h2>
+
         <p>
           At CHOP HOUSE 27, we believe good food should be enjoyable,
           satisfying and easy to order. Whether you're stopping by or
@@ -725,6 +792,8 @@
       </div>
     </section>
 
+    <!-- ORDER SECTION -->
+
     <section class="order-section" id="order">
       <div class="section-heading">
         <div class="eyebrow">Almost there</div>
@@ -733,32 +802,51 @@
       </div>
 
       <div class="order-layout">
+
+        <!-- CART -->
+
         <div class="panel">
           <h3>Your selection</h3>
+
           <div id="cart-items">
-            <p class="cart-empty">Your cart is empty. Add something delicious from our menu.</p>
+            <p class="cart-empty">
+              Your cart is empty. Add something delicious from our menu.
+            </p>
           </div>
+
           <div class="total-row">
             <span>Food total</span>
             <span id="cart-total">₦0</span>
           </div>
+
           <p class="form-note">
             Delivery charges, where applicable, will be confirmed by our team.
           </p>
         </div>
 
+        <!-- CUSTOMER DETAILS -->
+
         <div class="panel">
           <h3>Customer details</h3>
 
           <form id="checkout-form">
+
             <div class="form-group">
               <label for="customer-name">Full name *</label>
-              <input id="customer-name" type="text" placeholder="Enter your name" required>
+              <input
+                id="customer-name"
+                type="text"
+                placeholder="Enter your name"
+                required>
             </div>
 
             <div class="form-group">
               <label for="customer-phone">Phone number *</label>
-              <input id="customer-phone" type="tel" placeholder="Your phone number" required>
+              <input
+                id="customer-phone"
+                type="tel"
+                placeholder="Your phone number"
+                required>
             </div>
 
             <div class="form-group">
@@ -770,51 +858,80 @@
             </div>
 
             <div id="delivery-fields">
+
               <div class="form-group">
                 <label for="customer-address">Delivery address *</label>
-                <input id="customer-address" type="text" placeholder="House number, street, area">
+                <input
+                  id="customer-address"
+                  type="text"
+                  placeholder="House number, street, area">
               </div>
 
               <div class="form-group">
                 <label for="customer-landmark">Nearest landmark *</label>
-                <input id="customer-landmark" type="text" placeholder="A nearby landmark">
+                <input
+                  id="customer-landmark"
+                  type="text"
+                  placeholder="A nearby landmark">
               </div>
+
             </div>
 
             <div class="form-group">
               <label for="customer-notes">Additional instructions</label>
-              <textarea id="customer-notes" placeholder="Any special requests? (Optional)"></textarea>
+              <textarea
+                id="customer-notes"
+                placeholder="Any special requests? (Optional)"></textarea>
             </div>
 
             <p class="form-note">
-              Your order will open in WhatsApp so our team can confirm availability and arrangements.
+              Your order will open in WhatsApp so our team can confirm
+              availability and arrangements.
             </p>
 
-            <button class="submit-btn" id="submit-order" type="submit">
+            <button
+              class="submit-btn"
+              id="submit-order"
+              type="submit"
+              disabled>
               PLACE ORDER ON WHATSAPP
             </button>
+
           </form>
         </div>
+
       </div>
     </section>
+
+    <!-- LOCATION -->
 
     <section class="location-section">
       <div class="eyebrow">Come hungry, leave happy</div>
       <h2>Find CHOP HOUSE 27</h2>
       <p>NTA Roundabout, Lokoja, Kogi State, Nigeria.</p>
     </section>
+
   </main>
 
+  <!-- FOOTER -->
+
   <footer>
-    <p><strong>CHOP HOUSE 27</strong> · 27 Reasons to Love Every Bite</p>
-    <p style="margin-top:5px;">© <span id="year"></span> CHOP HOUSE 27. All rights reserved.</p>
+    <p>
+      <strong>CHOP HOUSE 27</strong> · 27 Reasons to Love Every Bite
+    </p>
+
+    <p style="margin-top:5px;">
+      © <span id="year"></span> CHOP HOUSE 27. All rights reserved.
+    </p>
   </footer>
 
   <script>
+    // BUSINESS WHATSAPP NUMBER
     const WHATSAPP_NUMBER = "2349138825432";
 
-    // These are the current sample menu items.
-    // You can replace the names and prices when your final menu is ready.
+    // CURRENT SAMPLE MENU
+    // These items and prices can be changed when the final menu is ready.
+
     const menu = [
       {
         id: 1,
@@ -860,10 +977,17 @@
       }
     ];
 
+    // CART STORAGE FOR THIS VISIT
+
     let cart = [];
 
-    const formatMoney = amount =>
-      "₦" + amount.toLocaleString("en-NG");
+    // FORMAT NAIRA
+
+    function formatMoney(amount) {
+      return "₦" + amount.toLocaleString("en-NG");
+    }
+
+    // DISPLAY MENU ITEMS
 
     function renderMenu() {
       const grid = document.getElementById("menu-grid");
@@ -871,12 +995,18 @@
       grid.innerHTML = menu.map(item => `
         <article class="menu-card">
           <div class="food-art" aria-hidden="true">${item.emoji}</div>
+
           <div class="menu-info">
             <h3>${item.name}</h3>
             <p>${item.description}</p>
+
             <div class="menu-bottom">
               <span class="price">${formatMoney(item.price)}</span>
-              <button class="add-btn" onclick="addToCart(${item.id})">
+
+              <button
+                class="add-btn"
+                type="button"
+                onclick="addToCart(${item.id})">
                 ADD TO ORDER +
               </button>
             </div>
@@ -885,6 +1015,8 @@
       `).join("");
     }
 
+    // ADD ITEM TO CART
+
     function addToCart(id) {
       const item = menu.find(product => product.id === id);
       const existing = cart.find(product => product.id === id);
@@ -892,14 +1024,20 @@
       if (existing) {
         existing.quantity += 1;
       } else {
-        cart.push({...item, quantity: 1});
+        cart.push({
+          ...item,
+          quantity: 1
+        });
       }
 
       renderCart();
     }
 
+    // CHANGE ITEM QUANTITY
+
     function changeQuantity(id, amount) {
       const item = cart.find(product => product.id === id);
+
       if (!item) return;
 
       item.quantity += amount;
@@ -911,10 +1049,14 @@
       renderCart();
     }
 
+    // REMOVE ITEM
+
     function removeFromCart(id) {
       cart = cart.filter(product => product.id !== id);
       renderCart();
     }
+
+    // CALCULATE FOOD TOTAL
 
     function getTotal() {
       return cart.reduce(
@@ -923,123 +1065,213 @@
       );
     }
 
+    // UPDATE CART DISPLAY
+
     function renderCart() {
       const container = document.getElementById("cart-items");
-      const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+
+      const count = cart.reduce(
+        (sum, item) => sum + item.quantity,
+        0
+      );
+
       const total = getTotal();
 
       document.getElementById("cart-count").textContent = count;
-      document.getElementById("cart-total").textContent = formatMoney(total);
 
-      document.getElementById("submit-order").disabled = cart.length === 0;
+      document.getElementById("cart-total").textContent =
+        formatMoney(total);
+
+      document.getElementById("submit-order").disabled =
+        cart.length === 0;
 
       if (cart.length === 0) {
-        container.innerHTML =
-          '<p class="cart-empty">Your cart is empty. Add something delicious from our menu.</p>';
+        container.innerHTML = `
+          <p class="cart-empty">
+            Your cart is empty. Add something delicious from our menu.
+          </p>
+        `;
+
         return;
       }
 
       container.innerHTML = cart.map(item => `
         <div class="cart-item">
+
           <div>
             <div class="cart-item-name">${item.name}</div>
             <div>${formatMoney(item.price * item.quantity)}</div>
           </div>
 
           <div class="cart-controls">
-            <button class="qty-btn" type="button"
-              onclick="changeQuantity(${item.id}, -1)">−</button>
+
+            <button
+              class="qty-btn"
+              type="button"
+              aria-label="Decrease ${item.name} quantity"
+              onclick="changeQuantity(${item.id}, -1)">
+              −
+            </button>
+
             <strong>${item.quantity}</strong>
-            <button class="qty-btn" type="button"
-              onclick="changeQuantity(${item.id}, 1)">+</button>
-            <button class="remove-btn" type="button"
-              onclick="removeFromCart(${item.id})">Remove</button>
+
+            <button
+              class="qty-btn"
+              type="button"
+              aria-label="Increase ${item.name} quantity"
+              onclick="changeQuantity(${item.id}, 1)">
+              +
+            </button>
+
+            <button
+              class="remove-btn"
+              type="button"
+              onclick="removeFromCart(${item.id})">
+              Remove
+            </button>
+
           </div>
         </div>
       `).join("");
     }
 
+    // DELIVERY OR PICKUP FIELDS
+
     const orderMethod = document.getElementById("order-method");
-    const deliveryFields = document.getElementById("delivery-fields");
-    const addressInput = document.getElementById("customer-address");
-    const landmarkInput = document.getElementById("customer-landmark");
+
+    const deliveryFields =
+      document.getElementById("delivery-fields");
+
+    const addressInput =
+      document.getElementById("customer-address");
+
+    const landmarkInput =
+      document.getElementById("customer-landmark");
 
     function updateDeliveryFields() {
       const isDelivery = orderMethod.value === "Delivery";
 
-      deliveryFields.style.display = isDelivery ? "block" : "none";
+      deliveryFields.style.display =
+        isDelivery ? "block" : "none";
+
       addressInput.required = isDelivery;
       landmarkInput.required = isDelivery;
     }
 
-    orderMethod.addEventListener("change", updateDeliveryFields);
+    orderMethod.addEventListener(
+      "change",
+      updateDeliveryFields
+    );
 
-    document.getElementById("checkout-form").addEventListener("submit", function(event) {
-      event.preventDefault();
+    // WHATSAPP CHECKOUT
 
-      if (cart.length === 0) {
-        alert("Please add at least one item to your order.");
-        return;
-      }
+    document
+      .getElementById("checkout-form")
+      .addEventListener("submit", function(event) {
 
-      const name = document.getElementById("customer-name").value.trim();
-      const phone = document.getElementById("customer-phone").value.trim();
-      const method = orderMethod.value;
-      const address = addressInput.value.trim();
-      const landmark = landmarkInput.value.trim();
-      const notes = document.getElementById("customer-notes").value.trim();
+        event.preventDefault();
 
-      if (!name || !phone) {
-        alert("Please enter your name and phone number.");
-        return;
-      }
+        if (cart.length === 0) {
+          alert("Please add at least one item to your order.");
+          return;
+        }
 
-      if (method === "Delivery" && (!address || !landmark)) {
-        alert("Please enter your delivery address and nearest landmark.");
-        return;
-      }
+        const name =
+          document.getElementById("customer-name").value.trim();
 
-      let message = "HELLO CHOP HOUSE 27!\n";
-      message += "I would like to place an order.\n\n";
+        const phone =
+          document.getElementById("customer-phone").value.trim();
 
-      message += "CUSTOMER INFORMATION\n";
-      message += "Name: " + name + "\n";
-      message += "Phone: " + phone + "\n";
-      message += "Order method: " + method + "\n\n";
+        const method = orderMethod.value;
 
-      if (method === "Delivery") {
-        message += "DELIVERY INFORMATION\n";
-        message += "Address: " + address + "\n";
-        message += "Nearest landmark: " + landmark + "\n\n";
-      }
+        const address = addressInput.value.trim();
 
-      message += "ORDER DETAILS\n";
+        const landmark = landmarkInput.value.trim();
 
-      cart.forEach(item => {
-        message += item.name + " x " + item.quantity +
-          " - " + formatMoney(item.price * item.quantity) + "\n";
+        const notes =
+          document.getElementById("customer-notes").value.trim();
+
+        if (!name || !phone) {
+          alert("Please enter your name and phone number.");
+          return;
+        }
+
+        if (
+          method === "Delivery" &&
+          (!address || !landmark)
+        ) {
+          alert("Please enter your delivery address and nearest landmark.");
+          return;
+        }
+
+        // BUILD WHATSAPP MESSAGE
+
+        let message = "HELLO CHOP HOUSE 27!\n";
+
+        message += "I would like to place an order.\n\n";
+
+        message += "CUSTOMER INFORMATION\n";
+        message += "Name: " + name + "\n";
+        message += "Phone: " + phone + "\n";
+        message += "Order method: " + method + "\n\n";
+
+        if (method === "Delivery") {
+          message += "DELIVERY INFORMATION\n";
+          message += "Address: " + address + "\n";
+          message += "Nearest landmark: " + landmark + "\n\n";
+        }
+
+        message += "ORDER DETAILS\n";
+
+        cart.forEach(item => {
+          message +=
+            item.name +
+            " x " +
+            item.quantity +
+            " - " +
+            formatMoney(item.price * item.quantity) +
+            "\n";
+        });
+
+        message += "\nFOOD TOTAL: " + formatMoney(getTotal()) + "\n\n";
+
+        message +=
+          "Additional instructions: " +
+          (notes || "None") +
+          "\n\n";
+
+        message +=
+          "Please confirm my order and " +
+          (
+            method === "Delivery"
+              ? "delivery arrangements."
+              : "pickup arrangements."
+          );
+
+        // OPEN WHATSAPP WITH ORDER DETAILS
+
+        const whatsappURL =
+          "https://api.whatsapp.com/send/?phone=" +
+          WHATSAPP_NUMBER +
+          "&text=" +
+          encodeURIComponent(message) +
+          "&type=phone_number&app_absent=0";
+
+        window.location.href = whatsappURL;
       });
 
-      message += "\nFOOD TOTAL: " + formatMoney(getTotal()) + "\n\n";
-      message += "Additional instructions: " + (notes || "None") + "\n\n";
-      message += "Please confirm my order and " +
-        (method === "Delivery" ? "delivery arrangements." : "pickup arrangements.");
+    // AUTOMATIC FOOTER YEAR
 
-      const whatsappURL =
-        "https://api.whatsapp.com/send/?phone=" +
-        WHATSAPP_NUMBER +
-        "&text=" +
-        encodeURIComponent(message) +
-        "&type=phone_number&app_absent=0";
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
 
-      window.location.href = whatsappURL;
-    });
-
-    document.getElementById("year").textContent = new Date().getFullYear();
+    // INITIAL PAGE SETUP
 
     renderMenu();
     renderCart();
     updateDeliveryFields();
+
   </script>
+
 </body>
 </html>
