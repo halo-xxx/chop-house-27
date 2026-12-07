@@ -2,1065 +2,1044 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#142817">
-
-<title>CHOP HOUSE 27 | 27 Reasons to Love Every Bite</title>
-<meta name="description" content="Discover satisfying flavours and freshly prepared meals at CHOP HOUSE 27, Lokoja.">
-
-<style>
-:root {
-  --green: #142817;
-  --green-light: #203b27;
-  --gold: #c58a27;
-  --ivory: #f4ebdd;
-  --cream: #fffaf1;
-  --ink: #171717;
-  --muted: #77766f;
-  --line: #e8dfd1;
-  --white: #ffffff;
-}
-
-* {
-  box-sizing: border-box;
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
-body {
-  margin: 0;
-  background: var(--cream);
-  color: var(--ink);
-  font-family: Arial, Helvetica, sans-serif;
-}
-
-button, input, textarea, select {
-  font: inherit;
-}
-
-button {
-  cursor: pointer;
-}
-
-.announcement {
-  background: var(--green);
-  color: var(--ivory);
-  text-align: center;
-  padding: 11px;
-  font-size: 10px;
-  letter-spacing: 3px;
-}
-
-header {
-  background: var(--cream);
-  padding: 19px 6%;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 15px;
-  border-bottom: 1px solid var(--line);
-  position: sticky;
-  top: 0;
-  z-index: 10;
-}
-
-.brand {
-  color: var(--green);
-  font-family: Georgia, serif;
-  font-size: 23px;
-  font-weight: bold;
-  letter-spacing: 1px;
-  white-space: nowrap;
-}
-
-.brand span,
-.footer-brand span {
-  color: var(--gold);
-}
-
-nav {
-  display: flex;
-  gap: 24px;
-  align-items: center;
-}
-
-nav a {
-  text-decoration: none;
-  color: var(--ink);
-  font-size: 13px;
-}
-
-.cart-button,
-.primary-button {
-  background: var(--gold);
-  color: var(--green);
-  border: 0;
-  padding: 12px 18px;
-  font-weight: bold;
-  border-radius: 3px;
-}
-
-.hero {
-  background: var(--green);
-  color: var(--ivory);
-  padding: 95px 8%;
-  min-height: 455px;
-  display: flex;
-  align-items: center;
-}
-
-.hero-content {
-  max-width: 680px;
-}
-
-.eyebrow {
-  color: var(--gold);
-  letter-spacing: 4px;
-  font-size: 10px;
-  font-weight: bold;
-  text-transform: uppercase;
-}
-
-h1 {
-  font-family: Georgia, serif;
-  font-weight: normal;
-  font-size: clamp(45px, 7vw, 82px);
-  line-height: 1.04;
-  margin: 20px 0;
-}
-
-.hero p {
-  color: #e4dccd;
-  line-height: 1.9;
-  max-width: 480px;
-  font-size: 14px;
-}
-
-.hero .primary-button {
-  margin-top: 20px;
-}
-
-.section {
-  padding: 75px 7%;
-}
-
-.section-heading {
-  margin-bottom: 30px;
-}
-
-h2 {
-  font-family: Georgia, serif;
-  font-size: clamp(30px, 4vw, 44px);
-  font-weight: normal;
-  color: var(--green);
-  margin: 12px 0;
-}
-
-.intro {
-  color: var(--muted);
-  line-height: 1.8;
-  font-size: 14px;
-}
-
-.categories {
-  display: flex;
-  gap: 10px;
-  flex-wrap: wrap;
-  margin-bottom: 30px;
-}
-
-.category {
-  border: 1px solid var(--line);
-  background: transparent;
-  color: var(--green);
-  padding: 10px 18px;
-  border-radius: 30px;
-  font-size: 12px;
-}
-
-.category.active {
-  background: var(--green);
-  color: var(--ivory);
-  border-color: var(--green);
-}
-
-.menu-grid {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
-}
-
-.food-card {
-  background: var(--white);
-  border: 1px solid var(--line);
-  overflow: hidden;
-}
-
-.food-art {
-  height: 180px;
-  background: var(--ivory);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 65px;
-}
-
-.food-info {
-  padding: 18px;
-}
-
-.food-info h3 {
-  font-family: Georgia, serif;
-  color: var(--green);
-  font-size: 21px;
-  font-weight: normal;
-  margin: 0 0 8px;
-}
-
-.food-info p {
-  color: var(--muted);
-  font-size: 12px;
-  line-height: 1.6;
-  min-height: 38px;
-}
-
-.food-bottom {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 10px;
-  margin-top: 15px;
-}
-
-.price {
-  color: var(--green);
-  font-weight: bold;
-}
-
-.add-button {
-  background: var(--green);
-  color: white;
-  border: 0;
-  padding: 10px 14px;
-  font-size: 12px;
-}
-
-.about {
-  background: var(--ivory);
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 45px;
-  align-items: center;
-}
-
-.about-mark {
-  background: var(--green);
-  color: var(--gold);
-  min-height: 270px;
-  display: grid;
-  place-items: center;
-  text-align: center;
-  font-family: Georgia, serif;
-  font-size: 42px;
-  padding: 25px;
-}
-
-.about-mark small {
-  display: block;
-  font-family: Arial, sans-serif;
-  font-size: 10px;
-  letter-spacing: 3px;
-  margin-top: 15px;
-}
-
-footer {
-  background: var(--green);
-  color: var(--ivory);
-  padding: 48px 7%;
-  text-align: center;
-}
-
-footer p {
-  color: #c9c1b3;
-  font-size: 13px;
-  line-height: 1.8;
-}
-
-.footer-brand {
-  font: bold 27px Georgia, serif;
-}
-
-.overlay {
-  display: none;
-  position: fixed;
-  inset: 0;
-  background: #0009;
-  z-index: 20;
-  justify-content: flex-end;
-}
-
-.overlay.open {
-  display: flex;
-}
-
-.cart-panel {
-  background: var(--cream);
-  width: min(460px, 100%);
-  height: 100%;
-  overflow-y: auto;
-  padding: 25px;
-}
-
-.cart-heading {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-bottom: 1px solid var(--line);
-  padding-bottom: 15px;
-}
-
-.cart-heading h2 {
-  font-size: 28px;
-  margin: 0;
-}
-
-.close-button {
-  background: transparent;
-  border: 0;
-  font-size: 28px;
-  color: var(--green);
-}
-
-.cart-item {
-  display: flex;
-  justify-content: space-between;
-  gap: 12px;
-  padding: 17px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.cart-item strong {
-  color: var(--green);
-}
-
-.cart-item small {
-  display: block;
-  color: var(--muted);
-  margin-top: 6px;
-}
-
-.quantity {
-  display: flex;
-  gap: 9px;
-  align-items: center;
-}
-
-.quantity button {
-  border: 1px solid var(--line);
-  background: white;
-  padding: 5px 10px;
-}
-
-.total {
-  display: flex;
-  justify-content: space-between;
-  font-size: 19px;
-  font-weight: bold;
-  color: var(--green);
-  padding: 20px 0;
-  border-bottom: 1px solid var(--line);
-}
-
-.checkout h3 {
-  font-family: Georgia, serif;
-  color: var(--green);
-  font-weight: normal;
-  font-size: 23px;
-  margin-top: 25px;
-}
-
-.checkout label {
-  display: block;
-  color: var(--green);
-  font-size: 12px;
-  font-weight: bold;
-  margin: 16px 0 7px;
-}
-
-.checkout input,
-.checkout textarea,
-.checkout select {
-  width: 100%;
-  border: 1px solid var(--line);
-  background: white;
-  padding: 13px;
-  border-radius: 2px;
-  outline-color: var(--gold);
-}
-
-.checkout textarea {
-  min-height: 85px;
-  resize: vertical;
-}
-
-#delivery-fields {
-  display: block;
-}
-
-.whatsapp-button {
-  width: 100%;
-  background: var(--green);
-  color: white;
-  border: 0;
-  padding: 16px;
-  font-weight: bold;
-  margin-top: 20px;
-}
-
-.empty {
-  color: var(--muted);
-  padding: 35px 0;
-  text-align: center;
-  line-height: 1.8;
-}
-
-.note {
-  font-size: 11px;
-  color: var(--muted);
-  line-height: 1.7;
-}
-
-@media (max-width: 760px) {
-  header {
-    padding: 15px 5%;
-  }
-
-  nav {
-    gap: 10px;
-  }
-
-  nav a {
-    display: none;
-  }
-
-  .brand {
-    font-size: 19px;
-  }
-
-  .hero {
-    padding: 75px 7%;
-    min-height: 390px;
-  }
-
-  .section {
-    padding: 55px 6%;
-  }
-
-  .menu-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 12px;
-  }
-
-  .food-art {
-    height: 130px;
-    font-size: 48px;
-  }
-
-  .food-info {
-    padding: 13px;
-  }
-
-  .food-info h3 {
-    font-size: 17px;
-  }
-
-  .food-info p {
-    font-size: 11px;
-  }
-
-  .add-button {
-    padding: 9px;
-  }
-
-  .about {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 390px) {
-  .menu-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .food-art {
-    height: 160px;
-  }
-}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#142817">
+  <meta name="description" content="CHOP HOUSE 27 — 27 Reasons to Love Every Bite. Good food, great taste, right here in Lokoja.">
+  <title>CHOP HOUSE 27 | 27 Reasons to Love Every Bite</title>
+
+  <style>
+    :root {
+      --green: #142817;
+      --green-light: #203c27;
+      --gold: #c58a27;
+      --gold-light: #e4b95e;
+      --ivory: #f4ebdd;
+      --cream: #fffaf1;
+      --dark: #171717;
+      --muted: #77736b;
+      --white: #ffffff;
+      --border: rgba(20, 40, 23, .12);
+      --shadow: 0 12px 35px rgba(20, 40, 23, .09);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      line-height: 1.6;
+    }
+
+    button, input, select, textarea {
+      font: inherit;
+    }
+
+    button {
+      cursor: pointer;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .top-line {
+      height: 5px;
+      background: var(--gold);
+    }
+
+    header {
+      background: var(--green);
+      color: var(--ivory);
+      padding: 15px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      box-shadow: 0 5px 20px rgba(0,0,0,.12);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      min-width: 0;
+    }
+
+    .brand img {
+      display: block;
+      width: 190px;
+      max-height: 75px;
+      object-fit: contain;
+      object-position: left center;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 27px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 1px;
+      text-transform: uppercase;
+    }
+
+    nav a {
+      transition: color .2s;
+    }
+
+    nav a:hover {
+      color: var(--gold-light);
+    }
+
+    .cart-nav {
+      background: var(--gold);
+      color: var(--green);
+      border: 0;
+      padding: 11px 17px;
+      border-radius: 3px;
+      font-weight: 800;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 80% 20%, rgba(197,138,39,.15), transparent 30%),
+        linear-gradient(115deg, #102315, #1d3924);
+      color: var(--ivory);
+      padding: 90px 7% 95px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "27";
+      position: absolute;
+      right: 5%;
+      bottom: -115px;
+      font-family: Georgia, serif;
+      font-size: clamp(250px, 35vw, 480px);
+      line-height: 1;
+      color: rgba(255,255,255,.035);
+      pointer-events: none;
+    }
+
+    .hero-content {
+      max-width: 720px;
+      position: relative;
+      z-index: 1;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 12px;
+      letter-spacing: 4px;
+      text-transform: uppercase;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: clamp(43px, 6vw, 76px);
+      line-height: 1.04;
+      font-weight: 500;
+      max-width: 700px;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+      font-style: italic;
+    }
+
+    .hero p {
+      max-width: 510px;
+      color: rgba(244,235,221,.8);
+      font-size: 16px;
+      margin-bottom: 32px;
+    }
+
+    .primary-btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--green);
+      padding: 15px 25px;
+      border: 0;
+      border-radius: 3px;
+      font-weight: 800;
+      letter-spacing: .5px;
+      transition: background .2s, transform .2s;
+    }
+
+    .primary-btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .intro-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      background: var(--ivory);
+      padding: 25px 7%;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .intro-item {
+      text-align: center;
+      padding: 8px 15px;
+      border-right: 1px solid rgba(20,40,23,.15);
+    }
+
+    .intro-item:last-child {
+      border-right: 0;
+    }
+
+    .intro-item strong {
+      display: block;
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 19px;
+      font-weight: 500;
+    }
+
+    .intro-item span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-top: 3px;
+    }
+
+    section {
+      padding: 75px 7%;
+    }
+
+    .section-heading {
+      text-align: center;
+      margin-bottom: 38px;
+    }
+
+    .section-heading .eyebrow {
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: clamp(34px, 4vw, 48px);
+      font-weight: 500;
+      line-height: 1.15;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .menu-section {
+      background: var(--cream);
+    }
+
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      max-width: 1120px;
+      margin: 0 auto;
+    }
+
+    .menu-card {
+      background: var(--white);
+      border: 1px solid var(--border);
+      box-shadow: 0 5px 18px rgba(20,40,23,.035);
+      transition: transform .2s, box-shadow .2s;
+    }
+
+    .menu-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+    }
+
+    .food-art {
+      height: 155px;
+      background: var(--ivory);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 65px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .menu-info {
+      padding: 20px;
+    }
+
+    .menu-info h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 21px;
+      font-weight: 600;
+    }
+
+    .menu-info p {
+      color: var(--muted);
+      font-size: 13px;
+      min-height: 40px;
+      margin: 7px 0 17px;
+    }
+
+    .menu-bottom {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .price {
+      color: var(--green);
+      font-weight: 800;
+      font-size: 17px;
+    }
+
+    .add-btn {
+      background: var(--green);
+      color: var(--ivory);
+      border: 0;
+      padding: 10px 14px;
+      font-size: 12px;
+      font-weight: 800;
+      border-radius: 2px;
+    }
+
+    .add-btn:hover {
+      background: var(--gold);
+      color: var(--green);
+    }
+
+    .about-section {
+      background: var(--ivory);
+      text-align: center;
+    }
+
+    .about-copy {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .about-copy p {
+      color: #625f57;
+      font-size: 15px;
+      margin-top: 17px;
+    }
+
+    .about-mark {
+      color: var(--gold);
+      font-family: Georgia, serif;
+      font-size: 54px;
+      line-height: 1;
+      margin-bottom: 10px;
+    }
+
+    .order-section {
+      background: #f9f5ed;
+    }
+
+    .order-layout {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--white);
+      padding: 27px;
+      border: 1px solid var(--border);
+      box-shadow: 0 8px 25px rgba(20,40,23,.045);
+    }
+
+    .panel h3 {
+      color: var(--green);
+      font-family: Georgia, serif;
+      font-size: 25px;
+      font-weight: 500;
+      margin-bottom: 20px;
+    }
+
+    .cart-empty {
+      color: var(--muted);
+      font-size: 14px;
+      padding: 10px 0 20px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--border);
+      font-size: 14px;
+    }
+
+    .cart-item-name {
+      color: var(--green);
+      font-weight: 700;
+    }
+
+    .cart-controls {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      white-space: nowrap;
+    }
+
+    .qty-btn {
+      width: 27px;
+      height: 27px;
+      border: 1px solid var(--border);
+      background: var(--ivory);
+      color: var(--green);
+      font-weight: 800;
+    }
+
+    .remove-btn {
+      border: 0;
+      background: transparent;
+      color: #a33;
+      font-size: 12px;
+      margin-left: 4px;
+    }
+
+    .total-row {
+      display: flex;
+      justify-content: space-between;
+      padding-top: 20px;
+      color: var(--green);
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .form-group {
+      margin-bottom: 15px;
+    }
+
+    .form-group label {
+      display: block;
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 800;
+      margin-bottom: 6px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px;
+      border: 1px solid #dedbd2;
+      background: #fffefa;
+      color: var(--dark);
+      outline: none;
+      border-radius: 2px;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+    }
+
+    .form-group textarea {
+      resize: vertical;
+      min-height: 80px;
+    }
+
+    .form-note {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 5px 0 17px;
+    }
+
+    .submit-btn {
+      width: 100%;
+      background: var(--green);
+      color: var(--ivory);
+      padding: 15px;
+      border: 0;
+      font-weight: 800;
+      letter-spacing: .5px;
+      border-radius: 2px;
+    }
+
+    .submit-btn:hover {
+      background: var(--gold);
+      color: var(--green);
+    }
+
+    .submit-btn:disabled {
+      opacity: .5;
+      cursor: not-allowed;
+    }
+
+    .location-section {
+      background: var(--green);
+      color: var(--ivory);
+      text-align: center;
+      padding: 55px 7%;
+    }
+
+    .location-section h2 {
+      font-family: Georgia, serif;
+      font-size: 34px;
+      font-weight: 500;
+      margin-bottom: 10px;
+    }
+
+    .location-section p {
+      color: rgba(244,235,221,.75);
+      font-size: 14px;
+    }
+
+    footer {
+      background: #0d1b10;
+      color: rgba(244,235,221,.65);
+      text-align: center;
+      padding: 22px 15px;
+      font-size: 12px;
+    }
+
+    footer strong {
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 800px) {
+      header {
+        padding: 12px 5%;
+      }
+
+      .brand img {
+        width: 145px;
+        max-height: 60px;
+      }
+
+      nav {
+        gap: 12px;
+        font-size: 10px;
+      }
+
+      .menu-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .order-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 520px) {
+      header {
+        flex-wrap: wrap;
+        justify-content: center;
+      }
+
+      .brand {
+        width: 100%;
+        justify-content: center;
+      }
+
+      .brand img {
+        width: 170px;
+        max-height: 65px;
+        object-position: center;
+      }
+
+      nav {
+        width: 100%;
+        justify-content: center;
+        gap: 17px;
+      }
+
+      .hero {
+        padding: 65px 7% 75px;
+        text-align: center;
+      }
+
+      .hero-content {
+        margin: 0 auto;
+      }
+
+      .hero p {
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      .intro-strip {
+        padding: 17px 3%;
+      }
+
+      .intro-item {
+        padding: 5px;
+      }
+
+      .intro-item strong {
+        font-size: 15px;
+      }
+
+      .intro-item span {
+        font-size: 9px;
+        letter-spacing: .7px;
+      }
+
+      section {
+        padding: 55px 5%;
+      }
+
+      .menu-grid {
+        gap: 12px;
+      }
+
+      .food-art {
+        height: 115px;
+        font-size: 48px;
+      }
+
+      .menu-info {
+        padding: 13px;
+      }
+
+      .menu-info h3 {
+        font-size: 17px;
+      }
+
+      .menu-info p {
+        font-size: 12px;
+        min-height: 54px;
+      }
+
+      .price {
+        font-size: 14px;
+      }
+
+      .add-btn {
+        padding: 9px;
+        font-size: 10px;
+      }
+
+      .panel {
+        padding: 20px 16px;
+      }
+
+      .cart-item {
+        font-size: 12px;
+      }
+    }
+  </style>
 </head>
 
 <body>
+  <div class="top-line"></div>
 
-<div class="announcement">
-  GOOD FOOD. GOOD MOOD. ALWAYS.
-</div>
+  <header>
+    <a class="brand" href="#home" aria-label="CHOP HOUSE 27 home">
+      <img src="logo.png" alt="CHOP HOUSE 27 — 27 Reasons to Love Every Bite">
+    </a>
 
-<header>
-  <div class="brand">CHOP HOUSE <span>27</span></div>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#menu">Menu</a>
+      <a href="#about">Our Story</a>
+      <button class="cart-nav" onclick="document.getElementById('order').scrollIntoView({behavior:'smooth'})">
+        My Order (<span id="cart-count">0</span>)
+      </button>
+    </nav>
+  </header>
 
-  <nav>
-    <a href="#home">Home</a>
-    <a href="#menu">Our Menu</a>
-    <a href="#about">Our Story</a>
-
-    <button class="cart-button" onclick="openCart()">
-      Cart (<span id="cart-count">0</span>)
-    </button>
-  </nav>
-</header>
-
-<main>
-
-<section class="hero" id="home">
-  <div class="hero-content">
-    <div class="eyebrow">Welcome to CHOP HOUSE 27</div>
-
-    <h1>27 Reasons<br>to Love Every Bite.</h1>
-
-    <p>
-      Good food deserves a place of its own.
-      Discover satisfying flavours, freshly prepared meals
-      and a better way to enjoy every bite.
-    </p>
-
-    <button class="primary-button"
-      onclick="document.getElementById('menu').scrollIntoView()">
-      EXPLORE OUR MENU
-    </button>
-  </div>
-</section>
-
-<section class="section" id="menu">
-
-  <div class="section-heading">
-    <div class="eyebrow">Made to satisfy</div>
-    <h2>Something delicious awaits.</h2>
-    <p class="intro">
-      Explore our menu and add your favourites to your order.
-    </p>
-  </div>
-
-  <div class="categories" id="categories"></div>
-
-  <div class="menu-grid" id="menu-grid"></div>
-
-  <p class="note">
-    Menu items, descriptions and prices shown are temporary examples.
-    They will be replaced with the confirmed CHOP HOUSE 27 menu.
-  </p>
-
-</section>
-
-<section class="section about" id="about">
-
-  <div>
-    <div class="eyebrow">More than a meal</div>
-
-    <h2>Every bite tells a story.</h2>
-
-    <p class="intro">
-      At CHOP HOUSE 27, we're about bringing people together
-      over food worth enjoying. Whether it's a quick bite or
-      a satisfying meal, there's always a reason to come back.
-    </p>
-  </div>
-
-  <div class="about-mark">
-    <div>
-      CHOP HOUSE 27
-      <small>27 REASONS TO LOVE EVERY BITE</small>
-    </div>
-  </div>
-
-</section>
-
-</main>
-
-<footer>
-  <div class="footer-brand">
-    CHOP HOUSE <span>27</span>
-  </div>
-
-  <p>27 Reasons to Love Every Bite.</p>
-
-  <p>
-    Lokoja, Kogi State, Nigeria<br>
-    WhatsApp Orders: 09138825432
-  </p>
-
-  <p>
-    © <span id="year"></span> CHOP HOUSE 27.
-    All rights reserved.
-  </p>
-</footer>
-
-<!-- SHOPPING CART AND CHECKOUT -->
-
-<div class="overlay" id="cart-overlay" onclick="outsideClose(event)">
-
-  <aside class="cart-panel">
-
-    <div class="cart-heading">
-      <h2>Your Order</h2>
-      <button class="close-button" onclick="closeCart()">×</button>
-    </div>
-
-    <div id="cart-items"></div>
-
-    <div class="total">
-      <span>Food Total</span>
-      <span id="cart-total">₦0</span>
-    </div>
-
-    <div class="checkout">
-
-      <h3>Customer Information</h3>
-
-      <label for="customer-name">Full name *</label>
-      <input
-        id="customer-name"
-        type="text"
-        placeholder="Enter your full name"
-        autocomplete="name"
-      >
-
-      <label for="customer-phone">Phone number *</label>
-      <input
-        id="customer-phone"
-        type="tel"
-        placeholder="Enter your phone number"
-        autocomplete="tel"
-      >
-
-      <label for="order-type">How would you like to receive your order? *</label>
-
-      <select id="order-type" onchange="toggleDeliveryFields()">
-        <option value="Delivery">Delivery to my location</option>
-        <option value="Pickup">I'll pick up my order</option>
-      </select>
-
-      <div id="delivery-fields">
-
-        <h3>Delivery Information</h3>
-
-        <label for="delivery-address">Full delivery address *</label>
-        <textarea
-          id="delivery-address"
-          placeholder="House number, street name, area and town"
-          autocomplete="street-address"
-        ></textarea>
-
-        <label for="landmark">Nearest landmark *</label>
-        <input
-          id="landmark"
-          type="text"
-          placeholder="E.g. Near NTA Roundabout"
-        >
-
-        <p class="note">
-          Please provide a clear address and a nearby landmark
-          so our delivery team can locate you.
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="eyebrow">Welcome to CHOP HOUSE 27</div>
+        <h1>Good food.<br><span>Great moments.</span></h1>
+        <p>
+          Every bite should be worth remembering. Discover satisfying meals,
+          familiar favourites and flavours made to bring people together.
         </p>
+        <a class="primary-btn" href="#menu">EXPLORE OUR MENU</a>
+      </div>
+    </section>
 
+    <div class="intro-strip">
+      <div class="intro-item">
+        <strong>Made with care</strong>
+        <span>Good food, always</span>
+      </div>
+      <div class="intro-item">
+        <strong>Easy ordering</strong>
+        <span>Order on WhatsApp</span>
+      </div>
+      <div class="intro-item">
+        <strong>Lokoja, Kogi</strong>
+        <span>Find us locally</span>
+      </div>
+    </div>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div class="eyebrow">Something delicious</div>
+        <h2>Explore the Menu</h2>
+        <p>Choose your favourites and add them to your order.</p>
       </div>
 
-      <label for="order-notes">Additional instructions</label>
-      <textarea
-        id="order-notes"
-        placeholder="Special requests or directions for your order"
-      ></textarea>
+      <div class="menu-grid" id="menu-grid"></div>
+    </section>
 
-      <button class="whatsapp-button" onclick="sendOrder()">
-        CONTINUE TO WHATSAPP
-      </button>
+    <section class="about-section" id="about">
+      <div class="about-copy">
+        <div class="about-mark">27</div>
+        <div class="eyebrow">The CHOP HOUSE 27 experience</div>
+        <h2 style="font-family:Georgia,serif;color:var(--green);font-size:38px;font-weight:500;">
+          27 Reasons to Love Every Bite
+        </h2>
+        <p>
+          At CHOP HOUSE 27, we believe good food should be enjoyable,
+          satisfying and easy to order. Whether you're stopping by or
+          ordering from wherever you are, there's always a reason to enjoy
+          a good meal.
+        </p>
+      </div>
+    </section>
 
-      <p class="note">
-        Your order will be sent directly to CHOP HOUSE 27 on WhatsApp.
-        Delivery charges and order confirmation will be discussed
-        before fulfilment.
-      </p>
+    <section class="order-section" id="order">
+      <div class="section-heading">
+        <div class="eyebrow">Almost there</div>
+        <h2>Your Order</h2>
+        <p>Review your selection and send your order directly to us on WhatsApp.</p>
+      </div>
 
-    </div>
-
-  </aside>
-
-</div>
-
-<script>
-
-// ======================================
-// TEMPORARY MENU
-// Edit these dishes and prices later.
-// Prices are in Nigerian Naira.
-// ======================================
-
-const menu = [
-  {
-    id: 1,
-    name: "Jollof Rice",
-    category: "Rice",
-    price: 2500,
-    emoji: "🍚",
-    description: "A delicious local rice favourite."
-  },
-  {
-    id: 2,
-    name: "Fried Rice",
-    category: "Rice",
-    price: 3000,
-    emoji: "🥘",
-    description: "Colourful, tasty and satisfying."
-  },
-  {
-    id: 3,
-    name: "Chicken & Chips",
-    category: "Fast Food",
-    price: 4500,
-    emoji: "🍗",
-    description: "A hearty quick-meal option."
-  },
-  {
-    id: 4,
-    name: "Spaghetti",
-    category: "Pasta",
-    price: 2500,
-    emoji: "🍝",
-    description: "A comforting pasta favourite."
-  },
-  {
-    id: 5,
-    name: "Beef Burger",
-    category: "Fast Food",
-    price: 3500,
-    emoji: "🍔",
-    description: "A classic handheld favourite."
-  },
-  {
-    id: 6,
-    name: "Plantain",
-    category: "Sides",
-    price: 1000,
-    emoji: "🍌",
-    description: "A tasty side to complete your meal."
-  }
-];
-
-let cart = [];
-let activeCategory = "All";
-
-function money(amount) {
-  return "₦" + amount.toLocaleString("en-NG");
-}
-
-// ======================================
-// MENU CATEGORIES
-// ======================================
-
-function renderCategories() {
-
-  const categories = [
-    "All",
-    ...new Set(menu.map(item => item.category))
-  ];
-
-  document.getElementById("categories").innerHTML =
-    categories.map(category => `
-      <button
-        class="category ${category === activeCategory ? "active" : ""}"
-        onclick="setCategory('${category}')">
-        ${category}
-      </button>
-    `).join("");
-}
-
-function setCategory(category) {
-
-  activeCategory = category;
-
-  renderCategories();
-  renderMenu();
-}
-
-// ======================================
-// DISPLAY MENU
-// ======================================
-
-function renderMenu() {
-
-  const items = activeCategory === "All"
-    ? menu
-    : menu.filter(item => item.category === activeCategory);
-
-  document.getElementById("menu-grid").innerHTML =
-    items.map(item => `
-      <article class="food-card">
-
-        <div class="food-art">${item.emoji}</div>
-
-        <div class="food-info">
-
-          <h3>${item.name}</h3>
-
-          <p>${item.description}</p>
-
-          <div class="food-bottom">
-
-            <span class="price">
-              ${money(item.price)}
-            </span>
-
-            <button
-              class="add-button"
-              onclick="addToCart(${item.id})">
-              ADD +
-            </button>
-
+      <div class="order-layout">
+        <div class="panel">
+          <h3>Your selection</h3>
+          <div id="cart-items">
+            <p class="cart-empty">Your cart is empty. Add something delicious from our menu.</p>
           </div>
-
+          <div class="total-row">
+            <span>Food total</span>
+            <span id="cart-total">₦0</span>
+          </div>
+          <p class="form-note">
+            Delivery charges, where applicable, will be confirmed by our team.
+          </p>
         </div>
 
-      </article>
-    `).join("");
-}
+        <div class="panel">
+          <h3>Customer details</h3>
 
-// ======================================
-// SHOPPING CART
-// ======================================
+          <form id="checkout-form">
+            <div class="form-group">
+              <label for="customer-name">Full name *</label>
+              <input id="customer-name" type="text" placeholder="Enter your name" required>
+            </div>
 
-function addToCart(id) {
+            <div class="form-group">
+              <label for="customer-phone">Phone number *</label>
+              <input id="customer-phone" type="tel" placeholder="Your phone number" required>
+            </div>
 
-  const item = menu.find(product => product.id === id);
+            <div class="form-group">
+              <label for="order-method">Order method *</label>
+              <select id="order-method" required>
+                <option value="Delivery">Delivery</option>
+                <option value="Pickup">Pickup</option>
+              </select>
+            </div>
 
-  const existing = cart.find(product => product.id === id);
+            <div id="delivery-fields">
+              <div class="form-group">
+                <label for="customer-address">Delivery address *</label>
+                <input id="customer-address" type="text" placeholder="House number, street, area">
+              </div>
 
-  if (existing) {
-    existing.quantity++;
-  } else {
-    cart.push({
-      ...item,
-      quantity: 1
+              <div class="form-group">
+                <label for="customer-landmark">Nearest landmark *</label>
+                <input id="customer-landmark" type="text" placeholder="A nearby landmark">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="customer-notes">Additional instructions</label>
+              <textarea id="customer-notes" placeholder="Any special requests? (Optional)"></textarea>
+            </div>
+
+            <p class="form-note">
+              Your order will open in WhatsApp so our team can confirm availability and arrangements.
+            </p>
+
+            <button class="submit-btn" id="submit-order" type="submit">
+              PLACE ORDER ON WHATSAPP
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="location-section">
+      <div class="eyebrow">Come hungry, leave happy</div>
+      <h2>Find CHOP HOUSE 27</h2>
+      <p>NTA Roundabout, Lokoja, Kogi State, Nigeria.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>CHOP HOUSE 27</strong> · 27 Reasons to Love Every Bite</p>
+    <p style="margin-top:5px;">© <span id="year"></span> CHOP HOUSE 27. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const WHATSAPP_NUMBER = "2349138825432";
+
+    // These are the current sample menu items.
+    // You can replace the names and prices when your final menu is ready.
+    const menu = [
+      {
+        id: 1,
+        name: "Jollof Rice",
+        price: 2500,
+        description: "A much-loved Nigerian classic.",
+        emoji: "🍛"
+      },
+      {
+        id: 2,
+        name: "Fried Rice",
+        price: 3000,
+        description: "A colourful and satisfying favourite.",
+        emoji: "🍚"
+      },
+      {
+        id: 3,
+        name: "Chicken & Chips",
+        price: 4500,
+        description: "A hearty combination for a proper meal.",
+        emoji: "🍗"
+      },
+      {
+        id: 4,
+        name: "Spaghetti",
+        price: 2500,
+        description: "A simple, satisfying plate.",
+        emoji: "🍝"
+      },
+      {
+        id: 5,
+        name: "Beef Burger",
+        price: 3500,
+        description: "A filling favourite for any time.",
+        emoji: "🍔"
+      },
+      {
+        id: 6,
+        name: "Plantain",
+        price: 1000,
+        description: "A golden addition to your meal.",
+        emoji: "🍌"
+      }
+    ];
+
+    let cart = [];
+
+    const formatMoney = amount =>
+      "₦" + amount.toLocaleString("en-NG");
+
+    function renderMenu() {
+      const grid = document.getElementById("menu-grid");
+
+      grid.innerHTML = menu.map(item => `
+        <article class="menu-card">
+          <div class="food-art" aria-hidden="true">${item.emoji}</div>
+          <div class="menu-info">
+            <h3>${item.name}</h3>
+            <p>${item.description}</p>
+            <div class="menu-bottom">
+              <span class="price">${formatMoney(item.price)}</span>
+              <button class="add-btn" onclick="addToCart(${item.id})">
+                ADD TO ORDER +
+              </button>
+            </div>
+          </div>
+        </article>
+      `).join("");
+    }
+
+    function addToCart(id) {
+      const item = menu.find(product => product.id === id);
+      const existing = cart.find(product => product.id === id);
+
+      if (existing) {
+        existing.quantity += 1;
+      } else {
+        cart.push({...item, quantity: 1});
+      }
+
+      renderCart();
+    }
+
+    function changeQuantity(id, amount) {
+      const item = cart.find(product => product.id === id);
+      if (!item) return;
+
+      item.quantity += amount;
+
+      if (item.quantity <= 0) {
+        cart = cart.filter(product => product.id !== id);
+      }
+
+      renderCart();
+    }
+
+    function removeFromCart(id) {
+      cart = cart.filter(product => product.id !== id);
+      renderCart();
+    }
+
+    function getTotal() {
+      return cart.reduce(
+        (sum, item) => sum + item.price * item.quantity,
+        0
+      );
+    }
+
+    function renderCart() {
+      const container = document.getElementById("cart-items");
+      const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+      const total = getTotal();
+
+      document.getElementById("cart-count").textContent = count;
+      document.getElementById("cart-total").textContent = formatMoney(total);
+
+      document.getElementById("submit-order").disabled = cart.length === 0;
+
+      if (cart.length === 0) {
+        container.innerHTML =
+          '<p class="cart-empty">Your cart is empty. Add something delicious from our menu.</p>';
+        return;
+      }
+
+      container.innerHTML = cart.map(item => `
+        <div class="cart-item">
+          <div>
+            <div class="cart-item-name">${item.name}</div>
+            <div>${formatMoney(item.price * item.quantity)}</div>
+          </div>
+
+          <div class="cart-controls">
+            <button class="qty-btn" type="button"
+              onclick="changeQuantity(${item.id}, -1)">−</button>
+            <strong>${item.quantity}</strong>
+            <button class="qty-btn" type="button"
+              onclick="changeQuantity(${item.id}, 1)">+</button>
+            <button class="remove-btn" type="button"
+              onclick="removeFromCart(${item.id})">Remove</button>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    const orderMethod = document.getElementById("order-method");
+    const deliveryFields = document.getElementById("delivery-fields");
+    const addressInput = document.getElementById("customer-address");
+    const landmarkInput = document.getElementById("customer-landmark");
+
+    function updateDeliveryFields() {
+      const isDelivery = orderMethod.value === "Delivery";
+
+      deliveryFields.style.display = isDelivery ? "block" : "none";
+      addressInput.required = isDelivery;
+      landmarkInput.required = isDelivery;
+    }
+
+    orderMethod.addEventListener("change", updateDeliveryFields);
+
+    document.getElementById("checkout-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+
+      if (cart.length === 0) {
+        alert("Please add at least one item to your order.");
+        return;
+      }
+
+      const name = document.getElementById("customer-name").value.trim();
+      const phone = document.getElementById("customer-phone").value.trim();
+      const method = orderMethod.value;
+      const address = addressInput.value.trim();
+      const landmark = landmarkInput.value.trim();
+      const notes = document.getElementById("customer-notes").value.trim();
+
+      if (!name || !phone) {
+        alert("Please enter your name and phone number.");
+        return;
+      }
+
+      if (method === "Delivery" && (!address || !landmark)) {
+        alert("Please enter your delivery address and nearest landmark.");
+        return;
+      }
+
+      let message = "HELLO CHOP HOUSE 27!\n";
+      message += "I would like to place an order.\n\n";
+
+      message += "CUSTOMER INFORMATION\n";
+      message += "Name: " + name + "\n";
+      message += "Phone: " + phone + "\n";
+      message += "Order method: " + method + "\n\n";
+
+      if (method === "Delivery") {
+        message += "DELIVERY INFORMATION\n";
+        message += "Address: " + address + "\n";
+        message += "Nearest landmark: " + landmark + "\n\n";
+      }
+
+      message += "ORDER DETAILS\n";
+
+      cart.forEach(item => {
+        message += item.name + " x " + item.quantity +
+          " - " + formatMoney(item.price * item.quantity) + "\n";
+      });
+
+      message += "\nFOOD TOTAL: " + formatMoney(getTotal()) + "\n\n";
+      message += "Additional instructions: " + (notes || "None") + "\n\n";
+      message += "Please confirm my order and " +
+        (method === "Delivery" ? "delivery arrangements." : "pickup arrangements.");
+
+      const whatsappURL =
+        "https://api.whatsapp.com/send/?phone=" +
+        WHATSAPP_NUMBER +
+        "&text=" +
+        encodeURIComponent(message) +
+        "&type=phone_number&app_absent=0";
+
+      window.location.href = whatsappURL;
     });
-  }
 
-  renderCart();
-}
+    document.getElementById("year").textContent = new Date().getFullYear();
 
-function changeQuantity(id, change) {
-
-  const item = cart.find(product => product.id === id);
-
-  if (!item) return;
-
-  item.quantity += change;
-
-  cart = cart.filter(product => product.quantity > 0);
-
-  renderCart();
-}
-
-function renderCart() {
-
-  const count = cart.reduce(
-    (sum, item) => sum + item.quantity,
-    0
-  );
-
-  const total = cart.reduce(
-    (sum, item) => sum + item.price * item.quantity,
-    0
-  );
-
-  document.getElementById("cart-count").textContent = count;
-
-  document.getElementById("cart-total").textContent = money(total);
-
-  const container = document.getElementById("cart-items");
-
-  if (!cart.length) {
-
-    container.innerHTML = `
-      <div class="empty">
-        Your cart is empty.<br>
-        Add something delicious from our menu.
-      </div>
-    `;
-
-    return;
-  }
-
-  container.innerHTML = cart.map(item => `
-    <div class="cart-item">
-
-      <div>
-        <strong>${item.name}</strong>
-        <small>${money(item.price)} each</small>
-      </div>
-
-      <div class="quantity">
-
-        <button onclick="changeQuantity(${item.id}, -1)">−</button>
-
-        <span>${item.quantity}</span>
-
-        <button onclick="changeQuantity(${item.id}, 1)">+</button>
-
-      </div>
-
-    </div>
-  `).join("");
-}
-
-// ======================================
-// OPEN AND CLOSE CART
-// ======================================
-
-function openCart() {
-  document.getElementById("cart-overlay").classList.add("open");
-}
-
-function closeCart() {
-  document.getElementById("cart-overlay").classList.remove("open");
-}
-
-function outsideClose(event) {
-
-  if (event.target.id === "cart-overlay") {
-    closeCart();
-  }
-}
-
-// ======================================
-// DELIVERY AND PICKUP SELECTION
-// ======================================
-
-function toggleDeliveryFields() {
-
-  const orderType = document.getElementById("order-type").value;
-
-  const deliveryFields = document.getElementById("delivery-fields");
-
-  const isDelivery = orderType === "Delivery";
-
-  deliveryFields.style.display = isDelivery ? "block" : "none";
-
-  document.getElementById("delivery-address").required = isDelivery;
-
-  document.getElementById("landmark").required = isDelivery;
-}
-
-// ======================================
-// WHATSAPP CHECKOUT
-// ======================================
-
-function sendOrder() {
-
-  if (!cart.length) {
-
-    alert("Your cart is empty. Please add an item first.");
-
-    return;
-  }
-
-  const name = document.getElementById("customer-name").value.trim();
-
-  const phone = document.getElementById("customer-phone").value.trim();
-
-  const orderType = document.getElementById("order-type").value;
-
-  const address = document.getElementById("delivery-address").value.trim();
-
-  const landmark = document.getElementById("landmark").value.trim();
-
-  const notes = document.getElementById("order-notes").value.trim();
-
-  if (!name || !phone) {
-
-    alert("Please enter your full name and phone number.");
-
-    return;
-  }
-
-  if (orderType === "Delivery" && (!address || !landmark)) {
-
-    alert("Please enter your full delivery address and nearest landmark.");
-
-    return;
-  }
-
-  const total = cart.reduce(
-    (sum, item) => sum + item.price * item.quantity,
-    0
-  );
-
-  const orderLines = cart.map(item =>
-    `${item.name} x ${item.quantity} - ${money(item.price * item.quantity)}`
-  );
-
-  const message = [
-
-    "HELLO CHOP HOUSE 27!",
-    "I would like to place an order.",
-    "",
-    "CUSTOMER INFORMATION",
-    `Name: ${name}`,
-    `Phone: ${phone}`,
-    `Order method: ${orderType}`,
-
-    ...(orderType === "Delivery" ? [
-      "",
-      "DELIVERY INFORMATION",
-      `Address: ${address}`,
-      `Nearest landmark: ${landmark}`
-    ] : []),
-
-    "",
-    "ORDER DETAILS",
-    ...orderLines,
-
-    "",
-    `FOOD TOTAL: ${money(total)}`,
-
-    "",
-    `Additional instructions: ${notes || "None"}`,
-
-    "",
-    "Please confirm my order and delivery arrangements."
-
-  ].join("\n");
-
-  const whatsappUrl =
-    "https://wa.me/2349138825432?text=" +
-    encodeURIComponent(message);
-
-  window.open(whatsappUrl, "_blank");
-}
-
-// ======================================
-// INITIALISE WEBSITE
-// ======================================
-
-document.getElementById("year").textContent =
-  new Date().getFullYear();
-
-renderCategories();
-renderMenu();
-renderCart();
-toggleDeliveryFields();
-
-</script>
-
+    renderMenu();
+    renderCart();
+    updateDeliveryFields();
+  </script>
 </body>
 </html>
