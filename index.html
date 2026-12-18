@@ -494,8 +494,8 @@ footer strong{color:var(--gold2)}
 
         <div class="receipt-box">
           <strong style="color:#142817;font-size:13px">UPLOAD PAYMENT RECEIPT *</strong>
-          <p class="note">Upload your bank transfer receipt as a image.</p>
-          <input id="receipt" type="file" accept=".jpg,.jpeg,image/jpeg" required>
+          <p class="note">Upload your payment receipt as JPG, PNG or WEBP. Maximum size: 8MB.</p>
+          <input id="receipt" type="file" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" required>
           <img id="receipt-preview" alt="Payment receipt preview">
           <p id="receipt-status" class="note">No receipt selected.</p>
         </div>
@@ -771,18 +771,21 @@ receiptInput.addEventListener("change",function(){
     return;
   }
 
-  if(file.type!=="image/jpeg"){
-    alert("Please upload a JPEG/JPG receipt image.");
-    this.value="";
-    receiptStatus.textContent="No valid receipt selected.";
-    return;
-  }
+  const allowedTypes=["image/jpeg","image/png","image/webp"];
+const allowedExtensions=/\.(jpg|jpeg|png|webp)$/i;
 
-  if(file.size>5*1024*1024){
-    alert("Receipt image must be smaller than 5MB.");
-    this.value="";
-    receiptStatus.textContent="Receipt is too large.";
-    return;
+if(!allowedTypes.includes(file.type) && !allowedExtensions.test(file.name)){
+  alert("Please upload a JPG, PNG or WEBP receipt image.");
+  this.value="";
+  receiptStatus.textContent="No valid receipt selected.";
+  return;
+}
+
+  if(file.size>8*1024*1024){
+  alert("Receipt image must be smaller than 8MB.");
+  this.value="";
+  receiptStatus.textContent="Receipt is too large.";
+  return;
   }
 
   const reader=new FileReader();
@@ -806,10 +809,23 @@ document.getElementById("checkout-form").addEventListener("submit",function(even
 
   const file=receiptInput.files[0];
 
-  if(!file || file.type!=="image/jpeg"){
-    alert("Please upload your JPEG/JPG transfer receipt.");
-    return;
-  }
+  if(!file){
+  alert("Please upload your payment receipt.");
+  return;
+}
+
+const allowedTypes=["image/jpeg","image/png","image/webp"];
+const allowedExtensions=/\.(jpg|jpeg|png|webp)$/i;
+
+if(!allowedTypes.includes(file.type) && !allowedExtensions.test(file.name)){
+  alert("Please upload a JPG, PNG or WEBP receipt.");
+  return;
+}
+
+if(file.size>8*1024*1024){
+  alert("Receipt image must not exceed 8MB.");
+  return;
+}
 
   const name=document.getElementById("customer-name").value.trim();
   const phone=document.getElementById("customer-phone").value.trim();
@@ -862,7 +878,7 @@ document.getElementById("checkout-form").addEventListener("submit",function(even
   message+="Receipt selected: "+file.name+"\n";
   message+="Payment status: Awaiting staff verification\n";
   message+="Special instructions: "+(notes||"None")+"\n\n";
-  message+="I will attach my JPEG payment receipt to this WhatsApp message.\n";
+  message+="I will attach my payment receipt image to this WhatsApp message.\n";
   message+="Please verify my payment and confirm my order.";
 
   const url="https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message);
